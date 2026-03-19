@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="ISO-8859-1">
+    <title>Login Page</title>
+    <style>
+        /* Global Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            /* Gradient background color */
+            background: linear-gradient(to right, #6a11cb, #2575fc); /* Beautiful gradient */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+            background-color: #fff; /* White background for the container */
+            padding: 40px 60px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #2e3a59;
+        }
+
+        a {
+            display: inline-block;
+            text-decoration: none;
+            font-size: 18px;
+            color: #ffffff;
+            background-color: #4CAF50;
+            padding: 12px 30px;
+            border-radius: 25px;
+            margin: 10px 0;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        a:hover {
+            background-color: #45a049;
+            transform: translateY(-3px);
+        }
+
+        a:active {
+            background-color: #388e3c;
+        }
+
+        /* Styling for small screen devices */
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 40px;
+            }
+            h1 {
+                font-size: 30px;
+            }
+            a {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome</h1>
+        <a href="StudentLogin.html">Student Login</a>
+        <a href="AdminLogin.html">Admin Login</a>
+    </div>
+</body>
+</html>

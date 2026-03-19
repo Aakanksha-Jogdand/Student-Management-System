@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Add Student</title>
+<style>
+    /* Global Reset */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    /* Body Styling */
+    body {
+        font-family: Arial, sans-serif;
+        background-color:cyan; /* Light cyan background */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    /* Form Container */
+    .form-container {
+        background-color: #ffffff; /* White background for the form */
+        padding: 15px 30px; /* Further reduced padding for a smaller form */
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        max-width: 350px; /* Further decreased max-width for a smaller form */
+        width: 100%;
+    }
+
+    /* Form Title */
+    h1 {
+        font-size: 20px; /* Reduced font size for the title */
+        color: #2e3a59;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    /* Form Elements */
+    input[type="text"] {
+        width: 100%;
+        padding: 8px; /* Reduced padding for input fields */
+        margin: 6px 0; /* Reduced margin */
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        font-size: 14px; /* Smaller font size for inputs */
+        color: #333;
+    }
+
+    /* Submit Button */
+    input[type="submit"] {
+        background-color: #4CAF50;
+        color: white;
+        font-size: 14px; /* Smaller font size for button */
+        padding: 8px 16px; /* Reduced padding for button */
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        width: 100%;
+        transition: background-color 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #45a049;
+    }
+
+    /* Labels */
+    label {
+        font-size: 14px; /* Smaller font size for labels */
+        color: #333;
+        margin-bottom: 6px; /* Reduced margin */
+        display: block;
+        font-weight: bold;
+    }
+
+    /* Styling for small screens */
+    @media (max-width: 480px) {
+        .form-container {
+            padding: 10px 20px; /* Further reduced padding for smaller screens */
+        }
+
+        h1 {
+            font-size: 18px; /* Reduced font size for small screens */
+        }
+
+        input[type="submit"] {
+            font-size: 12px; /* Smaller font size for submit button */
+        }
+
+        input[type="text"] {
+            font-size: 12px; /* Smaller font size for text fields */
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="form-container">
+    <h1>Add Student</h1>
+    <form action="addStudent" method="post">
+        <label for="rollno">RollNo:</label>
+        <input type="text" name="rollno" id="rollno" required><br>
+
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name" required><br>
+
+        <label for="course">Course:</label>
+        <input type="text" name="course" id="course" required><br>
+
+        <label for="cjava">Marks of CoreJava:</label>
+        <input type="text" name="cjava" id="cjava" required><br>
+
+        <label for="ajava">Marks of AdvJava:</label>
+        <input type="text" name="ajava" id="ajava" required><br>
+
+        <label for="ui">Marks of UI:</label>
+        <input type="text" name="ui" id="ui" required><br>
+
+        <label for="db">Marks of DB:</label>
+        <input type="text" name="db" id="db" required><br>
+
+        <label for="tools">Marks of Tools:</label>
+        <input type="text" name="tools" id="tools" required><br>
+
+        <input type="submit" value="Add Student">
+    </form>
+</div>
+
+</body>
+</html>
